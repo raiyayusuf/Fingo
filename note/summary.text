@@ -1,0 +1,2 @@
+pip3 install opencv-python ultralytics numpy
+pip3 install "numpy<2" --force-reinstall
